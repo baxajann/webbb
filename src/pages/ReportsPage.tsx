@@ -155,7 +155,8 @@ const ReportsPage: React.FC = () => {
               <PolarGrid stroke="rgba(56,97,147,0.25)" />
               <PolarAngleAxis dataKey="subject" tick={{ fill: '#4a6785', fontSize: 11 }} />
               <Radar name="Эффективность (%)" dataKey="A" stroke="#3b82f6" fill="#3b82f6" fillOpacity={0.2} strokeWidth={2} dot={{ fill: '#3b82f6', r: 3 }} />
-              <Tooltip contentStyle={tooltipStyle} formatter={(v: number) => [`${Math.round(v)}%`, 'Показатель']} />
+              <Tooltip contentStyle={tooltipStyle} formatter={(v: any) => [`${Math.round(v)}%`, 'Показатель']} />
+
             </RadarChart>
           </ResponsiveContainer>
         </div>

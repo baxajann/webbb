@@ -439,7 +439,7 @@ export const ordersDB = {
     return order;
   },
 
-  update(id: string, data: Partial<OrderFormData & { status?: OrderStatus }>): Order {
+  update(id: string, data: Partial<OrderFormData & { status?: any }>): Order {
     const orders = getAll<Order>(KEYS.orders);
     const idx = orders.findIndex(o => o.id === id);
     if (idx === -1) throw new Error('Заказ не найден');
